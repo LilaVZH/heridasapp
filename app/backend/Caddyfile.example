@@ -1,0 +1,16 @@
+{$HERIDASAPP_DOMINIO} {
+    encode zstd gzip
+
+    @documentacion path /docs /redoc /openapi.json
+    respond @documentacion 404
+
+    request_body {
+        max_size 43MB
+    }
+
+    reverse_proxy 127.0.0.1:8000 {
+        transport http {
+            response_header_timeout 180s
+        }
+    }
+}

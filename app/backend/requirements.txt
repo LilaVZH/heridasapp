@@ -1,0 +1,12 @@
+fastapi==0.163.1
+uvicorn==0.54.0
+python-multipart==0.0.34
+pwdlib[argon2]==0.4.2
+PyJWT==2.15.1
+tzdata==2026.6
+torch==2.6.0
+torchvision==0.21.0
+opencv-contrib-python==5.0.0.93
+segmentation-models-pytorch==0.6.0
+Pillow==12.3.0
+numpy==2.5.4
